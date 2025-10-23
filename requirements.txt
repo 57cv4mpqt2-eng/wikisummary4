@@ -1,0 +1,6 @@
+Flask
+wikipedia
+sumy
+gunicorn
+numpy
+tinysegmenter
